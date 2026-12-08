@@ -1,0 +1,62 @@
+# Fills in publication metadata for new DOIs, then publishes the site to GitHub Pages.
+# One-time setup: repository Settings → Pages → Build and deployment → Source: "GitHub Actions".
+# Optional: Settings → Secrets and variables → Actions → Variables → CROSSREF_MAILTO = your email
+# (Crossref asks API users to identify themselves; it is not published anywhere).
+#
+# Two jobs: "build" packs the site, "deploy" publishes it only after "build" has
+# completely finished. This avoids the occasional
+# 'No artifacts named "github-pages" were found' error.
+
+name: Build and deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write     # to commit the filled-in metadata back to the repository
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-deploy
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Fill publication metadata from DOIs
+        run: python tools/add_doi.py --mailto "${{ vars.CROSSREF_MAILTO }}"
+
+      - name: Commit filled-in metadata (if any)
+        run: |
+          if [ -n "$(git status --porcelain data/publications.js)" ]; then
+            git config user.name  "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Fill publication metadata from DOI" data/publications.js
+            git push
+          fi
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

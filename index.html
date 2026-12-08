@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>David S Stolz</title>
+<meta name="description" content="I study how people experience their own interaction with their environment, using computational modelling, behavioural experiments and neuroimaging.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<!-- data-name is used for the browser tab title -->
+<body data-name="David S Stolz">
+<div class="app">
+
+  <!-- =================================================================
+       CONTENT HALF (left in landscape, top in portrait).
+       Every <article class="page" data-page="..."> is one state; only the
+       current one is shown. The ids must match STATES in assets/site.js.
+       ================================================================= -->
+  <section class="content" id="content">
+    <header class="c-head">
+      <span class="brand">David S Stolz<small>Psychology &amp; Cognitive Neuroscience</small></span>
+      <span class="c-loc" id="c-loc">00 — About</span>
+    </header>
+
+    <!-- ============================== 00 About ============================== -->
+    <article class="page active" data-page="home">
+      <header class="hero-grid">
+        <figure class="portrait">
+          <!-- Put your photo at assets/portrait.jpg (portrait format, ~600 x 750 px) -->
+          <img src="assets/portrait.PNG" alt="Portrait of David S Stolz" width="160" height="200"
+               onerror="this.onerror=null;this.src='assets/portrait-placeholder.svg';">
+        </figure>
+        <div>
+          <p class="kicker">Postdoctoral Researcher · Social Neuroscience & Computational Psychiatry Labs · Universität zu Lübeck, Germany</p>
+          <h1>How can we interact with the world around us, and how do we experience all this?</h1>
+          <p class="lede">I am a researcher in psychology and cognitive neuroscience. 
+          I try to understand how people interact with their environment, and how they come to have subjective experiences of
+          this interaction. I combine behavioral experiments, psychometric questionnaires, computational modelling, and neuroimaging to seek for answers to these questions.</p>
+        </div>
+      </header>
+
+      <figure class="fig-wrap reveal">
+        <svg class="fig fig-hero" data-fig="pomdp" role="img"
+             aria-label="Graphical model of a partially observable Markov decision process over three time steps"></svg>
+        <figcaption><b>Fig. 1</b> — A partially observable Markov decision process. Hidden states <i>s</i>
+          evolve according to transitions <i>B</i> that depend on a policy <i>π</i> and generate observations
+          <i>o</i> through a likelihood <i>A</i>. This website is one, too: the tiles are different states of the environment that you can reach by clicking on them
+          , and four dials set how precise its transitions and observations are, how reachable its states,
+          and how many actions you have.</figcaption>
+      </figure>
+
+      <section class="sec reveal">
+        <div class="sec-label">
+          <h2>Research interests</h2>
+          <svg class="fig fig-small" data-fig="loop" aria-hidden="true"></svg>
+        </div>
+        <div class="sec-body">
+          <ul class="items">
+            <li><span class="num">i</span><div><h3>Subjective experiences of control</h3>
+              <p>Do we feel that we have choices of how to act? And do our actions help us to achieve our goals?</p></div></li>
+            <li><span class="num">ii</span><div><h3>Confidence & affective experience</h3>
+              <p>How confident are we that our behavior will lead to intended outcomes - and how does it make us feel when they do?</p></div></li>
+            <li><span class="num">iii</span><div><h3>Learning about our ability to exert control</h3>
+              <p>How do our actions, failures, and successes contribute to our ability-beliefs?</p></div></li>
+            <li><span class="num">iv</span><div><h3>Computations and neural activity</h3>
+              <p>How can we use computational models and neuroimaging to better understand the above processes?</p></div></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="sec reveal">
+        <div class="sec-label"><h2>Methods</h2></div>
+        <div class="sec-body cols">
+          <div><svg class="fig" data-fig="model" aria-hidden="true"></svg><h3>Modelling</h3>
+            <p>Computational models, simulation, parameter estimation.</p></div>
+          <div><svg class="fig" data-fig="behav" aria-hidden="true"></svg><h3>Behavioural experiments</h3>
+            <p>Online and lab paradigms with trial-by-trial subjective reports.</p></div>
+          <div><svg class="fig" data-fig="neuro" aria-hidden="true"></svg><h3>Neuroimaging</h3>
+            <p>Model-based fMRI analyses.</p></div>
+        </div>
+      </section>
+
+      <section class="sec reveal">
+        <div class="sec-label"><h2>Contact</h2></div>
+        <div class="sec-body">
+          <p><a href="mailto:da[dot]stolz[at]uni-luebeck[dot]de">da[dot]stolz[at]uni-luebeck[dot]de</a></p>
+          <p style="color:var(--muted)">Social Neuroscience & Computational Psychiatry Labs <br> Klinik für Psychiatrie und Psychotherapie<br>Universität zu Lübeck<br>Ratzeburger Allee 160, 23562 Lübeck, Germany</p>
+        </div>
+      </section>
+    </article>
+
+    <!-- ========================= 01 Latest research ========================= -->
+    <article class="page" data-page="research">
+      <header class="hero-grid">
+        <div class="sec-label"><svg class="fig fig-small" data-fig="chain" aria-hidden="true"></svg></div>
+        <div>
+          <p class="kicker">01 — Latest research</p>
+          <h1>Publications &amp; preprints</h1>
+          <p class="lede">Most recent first. For a complete list see
+            <a href="https://scholar.google.com/citations?user=PysUxCkAAAAJ" target="_blank" rel="noopener">Google Scholar</a> or
+            <a href="https://orcid.org/my-orcid?orcid=0000-0002-7239-7268" target="_blank" rel="noopener">ORCID</a>.</p>
+        </div>
+      </header>
+      <section class="sec">
+        <div class="sec-label"><h2>Selected</h2></div>
+        <div>
+          <!-- Filled from data/publications.js. data-highlight: your name as it appears in
+               author lists; several variants separated by | (e.g. "Your Name|Y. Name") -->
+          <ol id="pub-list" class="pubs" data-highlight="David S Stolz"></ol>
+          <noscript><p>This list needs JavaScript.</p></noscript>
+        </div>
+      </section>
+    </article>
+
+    <!-- ========================= 02 Media & outreach ======================== -->
+    <article class="page" data-page="outreach">
+      <header class="hero-grid">
+        <div class="sec-label"><svg class="fig fig-small" data-fig="fan" aria-hidden="true"></svg></div>
+        <div>
+          <p class="kicker">02 — Media &amp; outreach</p>
+          <h1>Science communication</h1>
+          <p class="lede">Page still under development....</p>
+        </div>
+      </header>
+      <section class="sec">
+        <div class="sec-label"><h2>Appearances</h2></div>
+        <div>
+          <!-- Filled from data/outreach.js -->
+          <ol id="outreach-list" class="rows"></ol>
+        </div>
+      </section>
+    </article>
+
+    <!-- ============================== 03 Links ============================== -->
+    <article class="page" data-page="links">
+      <header class="hero-grid">
+        <div class="sec-label"><svg class="fig fig-small" data-fig="net" aria-hidden="true"></svg></div>
+        <div>
+          <p class="kicker">03 — Links</p>
+          <h1>Elsewhere</h1>
+          <p class="lede">Profiles, code and the lab.</p>
+        </div>
+      </header>
+      <section class="sec">
+        <div class="sec-label"><h2>Profiles</h2></div>
+        <div>
+          <!-- Edit the hrefs below. rel="me" lets e.g. Bluesky/Mastodon verify the link. -->
+          <ul class="rows">
+            <li class="row linkrow reveal"><span class="glyph" data-glyph="Lab website" style="width:24px;height:24px;display:block"></span>
+              <a class="label" href="https://social-neuroscience-luebeck.com/" target="_blank" rel="noopener me">Lab website</a>
+              <div class="what"><a href="https://social-neuroscience-luebeck.com/" target="_blank" rel="noopener">social-neuroscience-luebeck</a></div><span class="arr">↗</span></li>
+            <li class="row linkrow reveal"><span class="glyph" data-glyph="Bluesky" style="width:24px;height:24px;display:block"></span>
+              <a class="label" href="https://bsky.app/profile/david-s-stolz.bsky.social" target="_blank" rel="noopener me">Bluesky</a>
+              <div class="what"><a href="https://bsky.app/profile/david-s-stolz.bsky.social" target="_blank" rel="noopener">@david-s-stolz.bsky.social</a></div><span class="arr">↗</span></li>
+            <li class="row linkrow reveal"><span class="glyph" data-glyph="Google Scholar" style="width:24px;height:24px;display:block"></span>
+              <a class="label" href="https://scholar.google.com/citations?user=PysUxCkAAAAJ" target="_blank" rel="noopener me">Google Scholar</a>
+              <div class="what"><a href="https://scholar.google.com/citations?user=PysUxCkAAAAJ" target="_blank" rel="noopener">Citations and full publication list</a></div><span class="arr">↗</span></li>
+            <li class="row linkrow reveal"><span class="glyph" data-glyph="ORCID" style="width:24px;height:24px;display:block"></span>
+              <a class="label" href="https://orcid.org/my-orcid?orcid=0000-0002-7239-7268" target="_blank" rel="noopener me">ORCID</a>
+              <div class="what"><a href="https://orcid.org/my-orcid?orcid=0000-0002-7239-7268" target="_blank" rel="noopener">0000-0002-7239-7268</a></div><span class="arr">↗</span></li>
+            <li class="row linkrow reveal"><span class="glyph" data-glyph="Research Square" style="width:24px;height:24px;display:block"></span>
+              <a class="label" href="https://www.researchgate.net/profile/David-Stolz" target="_blank" rel="noopener me">ResearchGate</a>
+              <div class="what"><a href="https://www.researchgate.net/profile/David-Stolz" target="_blank" rel="noopener">RG profile</a></div><span class="arr">↗</span></li>
+            <li class="row linkrow reveal"><span class="glyph" data-glyph="GitHub" style="width:24px;height:24px;display:block"></span>
+              <a class="label" href="https://github.com/dsstolz" target="_blank" rel="noopener me">GitHub</a>
+              <div class="what"><a href="https://github.com/dsstolz" target="_blank" rel="noopener">code and models</a></div><span class="arr">↗</span></li>
+            <li class="row linkrow reveal"><span class="glyph" data-glyph="Email" style="width:24px;height:24px;display:block"></span>
+              <a class="label" href="mailto:da[dot]stolz[at]uni-luebeck[dot]de" target="_blank" rel="noopener me">Email</a>
+              <div class="what"><a href="mailto:da[dot]stolz[at]uni-luebeck[dot]de" target="_blank" rel="noopener">da[dot]stolz[at]uni-luebeck[dot]de</a></div><span class="arr">↗</span></li>
+          </ul>
+        </div>
+      </section>
+    </article>
+
+    <!-- ===================== β Transition precision ========================= -->
+    <article class="page" data-page="transition">
+      <p class="kicker"><span class="sym">β</span> — Transition precision</p>
+      <h1>How reliably does an action lead where you aim?</h1>
+      <p class="lede">Every tile in the grid is an action. Turn the dial to set how deterministically a click
+        moves you to the tile you chose.</p>
+      <div class="dialpage">
+        <div class="big-dial" data-dial="transition"></div>
+        <div class="dial-read">
+          <div class="big-read"><i>β</i> = <span data-read="beta"></span></div>
+          <div class="sub">p(clicked tile) = <span data-read="pint"></span></div>
+          <svg class="bars" data-bars viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <p class="cap">The <i>K</i> + 1 possible outcomes of a click: the tile you chose (blue), the
+            other visible tiles, and staying where you are.</p>
+        </div>
+      </div>
+      <section class="sec">
+        <div class="sec-label"><h2>How it works</h2></div>
+        <div class="sec-body">
+          <p>A click on tile <i>a</i> is an action. With <i>K</i> tiles around you (see the
+            <i>K</i> dial) it has <i>K</i> + 1 possible outcomes: one of the visible tiles, or staying
+            where you are. Their probabilities form one column of a transition matrix <i>B</i>:</p>
+          <p class="formula">P(s′ | a) ∝ exp(β · 𝟙[s′ = a])</p>
+        </div>
+          <!--
+          <p>With <i>β</i> = 0 all outcomes are equally likely (<i>p</i> = 1/(<i>K</i> + 1)); as <i>β</i> → ∞ the
+            tile you chose is reached with certainty. Whenever the world does not do what you intended, a
+            note tells you what happened. The legal notice is always reached deterministically.</p>
+          -->
+      </section>
+    </article>
+
+    <!-- ===================== ζ Perceptual precision ========================= -->
+    <article class="page" data-page="perception">
+      <p class="kicker"><span class="sym">ζ</span> — Perceptual precision</p>
+      <h1>How clearly do you see where you are?</h1>
+      <p class="lede">Turn the dial down and the page is seen through sensory noise. The dials stay
+        legible, so you can always turn it back up.</p>
+      <div class="dialpage">
+        <div class="big-dial" data-dial="perception"></div>
+        <div class="dial-read">
+          <div class="big-read"><i>ζ</i> = <span data-read="zeta"></span></div>
+          <div class="sub">blur <i>σ</i> = <span data-read="blur"></span></div>
+          <svg class="gauss" data-gauss viewBox="0 0 100 26" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <p class="cap">Width of the observation noise.</p>
+        </div>
+      </div>
+      <section class="sec">
+        <div class="sec-label"><h2>How it works</h2></div>
+        <div class="sec-body">
+          <p><i>ζ</i> is the precision of the likelihood mapping <i>A</i> from states to observations.
+            Precision is inverse variance, so the page is blurred with a standard deviation of</p>
+          <p class="formula">σ = σ<sub>max</sub> / √(1 + ζ)</p>
+        </div>
+          <!--
+          <p><i>ζ</i> = 0 gives the maximal blur; <i>ζ</i> → ∞ a sharp page. The maximal blur and how much
+            the dials are spared are set at the top of <code>assets/site.js</code>.</p>
+          -->
+      </section>
+    </article>
+    
+    <!-- ===================== α State achievability ========================= -->
+    <!--
+    <article class="page" data-page="achievability">
+      <p class="kicker"><span class="sym">α</span> — State achievability</p>
+      <h1>Can you get there from here?</h1>
+      <p class="lede">Decide whether every page is always one move away, or whether the tiles around you are
+        drawn at random, so that some pages take a few moves to reach.</p>
+      <div class="dialpage">
+        <div class="big-dial" data-dial="achievability"></div>
+        <div class="dial-read">
+          <div class="big-read"><i>α</i> = <span data-read="alpha"></span></div>
+          <div class="sub">reachable in one move: <span data-read="reach"></span></div>
+          <div class="minigrid" data-minigrid aria-hidden="true"></div>
+          <p class="cap" data-missing></p>
+        </div>
+      </div>
+      <section class="sec">
+        <div class="sec-label"><h2>How it works</h2></div>
+        <div class="sec-body">
+          <p>After each move, the tiles that leave the grid re-enter on the opposite side in a new order.
+            With probability <i>α</i>, each re-entering tile is placed so that every page becomes reachable
+            in one move; otherwise it shows a page drawn at random.</p>
+          <p><i>α</i> = 1 shows as many different pages as there are tiles, so with all 8 tiles every page
+            is always one click away. At lower values, or with fewer tiles (see the <i>K</i> dial), some
+            pages disappear from your neighbourhood, and you have to plan a path to reach them.
+            Changes take effect with your next move.</p>
+        </div>
+      </section>
+    </article>
+    -->
+    
+    <!-- ===================== K Number of actions (Change to original code required: new page) === -->
+    <article class="page" data-page="actions">
+      <p class="kicker"><span class="sym">K</span> — Number of actions</p>
+      <h1>How many ways lead on from here?</h1>
+      <p class="lede">Set how many tiles surround the page you are on: from a single way on, to all eight.</p>
+      <div class="dialpage">
+        <div class="big-dial" data-dial="actions"></div>
+        <div class="dial-read">
+          <div class="big-read"><i>K</i> = <span data-read="kact"></span></div>
+          <div class="sub">reachable in one move: <span data-read="reach"></span></div>
+          <div class="minigrid" data-minigrid aria-hidden="true"></div>
+          <p class="cap" data-missing></p>
+        </div>
+      </div>
+      <section class="sec">
+        <div class="sec-label"><h2>How it works</h2></div>
+        <div class="sec-body">
+          <p><i>K</i> is the size of the action space: the number of tiles around the current page, between
+            1 and 8. The change is immediate: tiles appear or disappear as you turn the dial.</p>
+          <p>After each move, the <i>K</i> visible positions are drawn anew. Tiles that were already
+            visible are kept where possible; the tile you came from is just one candidate among the rest,
+            so even with <i>K</i> = 1 you are not stuck going back and forth. With fewer than eight tiles
+            not every page can be one click away. The <i>α</i> dial decides how well the visible tiles
+            are used to cover different pages, and <i>β</i> how reliably clicking one of them takes you
+            there.</p>
+        </div>
+      </section>
+    </article>
+
+    <!-- Footer: the legal link is a plain link, so it is never randomised -->
+    <footer class="foot">
+      <span>&copy; <span id="year">2026</span> David S Stolz</span>
+      <a href="legal.html">Impressum &amp; Privacy</a>
+      <span class="hint" aria-hidden="true"></span>
+    </footer>
+  </section>
+
+  <!-- =================================================================
+       NAVIGATION HALF (right in landscape, bottom in portrait).
+       The tiles are generated by assets/site.js.
+       ================================================================= -->
+  <nav class="navpane" aria-label="Navigation grid">
+    <div class="grid-window"><div class="grid" id="grid"></div></div>
+  </nav>
+</div>
+
+<script src="data/publications.js"></script>
+<script src="data/outreach.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

@@ -46,9 +46,8 @@
              aria-label="Graphical model of a partially observable Markov decision process over three time steps"></svg>
         <figcaption><b>Fig. 1</b> — A partially observable Markov decision process. Hidden states <i>s</i>
           evolve according to transitions <i>B</i> that depend on a policy <i>π</i> and generate observations
-          <i>o</i> through a likelihood <i>A</i>. This website is one, too: the tiles are different states of the environment that you can reach by clicking on them
-          , and four dials set how precise its transitions and observations are, how reachable its states,
-          and how many actions you have.</figcaption>
+          <i>o</i> through a likelihood mapping <i>A</i>. This website is inspired by one, too: the tiles are different states of the environment that you can reach by clicking on them. 
+          By using the different dials, you can additionally set perceptual precision, number of available actions in the current state, and the reliability with which actions elicit intended transitions to other states. </figcaption>
       </figure>
 
       <section class="sec reveal">
@@ -195,8 +194,8 @@
         <div class="sec-body">
           <p>A click on tile <i>a</i> is an action. With <i>K</i> tiles around you (see the
             <i>K</i> dial) it has <i>K</i> + 1 possible outcomes: one of the visible tiles, or staying
-            where you are. Their probabilities form one column of a transition matrix <i>B</i>:</p>
-          <p class="formula">P(s′ | a) ∝ exp(β · 𝟙[s′ = a])</p>
+            where you are. <!-- Their probabilities form one column of a transition matrix <i>B</i>:</p>
+          <p class="formula">P(s′ | a) ∝ exp(β · 𝟙[s′ = a])</p> -->
         </div>
           <!--
           <p>With <i>β</i> = 0 all outcomes are equally likely (<i>p</i> = 1/(<i>K</i> + 1)); as <i>β</i> → ∞ the
@@ -224,9 +223,9 @@
       <section class="sec">
         <div class="sec-label"><h2>How it works</h2></div>
         <div class="sec-body">
-          <p><i>ζ</i> is the precision of the likelihood mapping <i>A</i> from states to observations.
-            Precision is inverse variance, so the page is blurred with a standard deviation of</p>
-          <p class="formula">σ = σ<sub>max</sub> / √(1 + ζ)</p>
+          <p><i>ζ</i> is the precision of the likelihood mapping <i>A</i> from states to observations, so with lower <i>ζ</i>, things get more blurry.</p>
+            <!-- Precision is inverse variance, so the page is blurred with a standard deviation of</p>
+          <p class="formula">σ = σ<sub>max</sub> / √(1 + ζ) </p> --> 
         </div>
           <!--
           <p><i>ζ</i> = 0 gives the maximal blur; <i>ζ</i> → ∞ a sharp page. The maximal blur and how much
@@ -236,7 +235,6 @@
     </article>
     
     <!-- ===================== α State achievability ========================= -->
-    <!--
     <article class="page" data-page="achievability">
       <p class="kicker"><span class="sym">α</span> — State achievability</p>
       <h1>Can you get there from here?</h1>
@@ -264,7 +262,6 @@
         </div>
       </section>
     </article>
-    -->
     
     <!-- ===================== K Number of actions (Change to original code required: new page) === -->
     <article class="page" data-page="actions">
@@ -288,9 +285,9 @@
           <p>After each move, the <i>K</i> visible positions are drawn anew. Tiles that were already
             visible are kept where possible; the tile you came from is just one candidate among the rest,
             so even with <i>K</i> = 1 you are not stuck going back and forth. With fewer than eight tiles
-            not every page can be one click away. The <i>α</i> dial decides how well the visible tiles
+            not every page can be one click away. <!--The <i>α</i> dial decides how well the visible tiles
             are used to cover different pages, and <i>β</i> how reliably clicking one of them takes you
-            there.</p>
+            there.--></p>
         </div>
       </section>
     </article>

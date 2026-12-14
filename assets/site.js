@@ -432,6 +432,7 @@
     s = Math.max(0, Math.min(1, s));
     V[key] = s >= 0.985 ? 1 : s <= 0.015 ? 0 : Math.round(s * 1000) / 1000;
     if (key === 'k') { V.k = Math.round(Math.round(V.k * 7) / 7 * 1000) / 1000; applyK(); } // Change to original code required (K is discrete, applies at once)
+    if (key === 'a') applyAlpha(); // Change to original code required (α = 0 applies at once)
     applyBlur();
     updateDials();
     replaceURL();
@@ -613,7 +614,15 @@
   // With probability α a fresh tile is used to make missing states reachable,
   // otherwise it shows a random state. α = 1: as many different states as the
   // K visible tiles allow (all states, if K ≥ number of other states).
-  function fillFresh(nb, active, fresh, center, pool) {
+  function fillFresh(nb, active, fresh, center, pool, one) { // Change to original code required (new optional argument "one")
+    // Change to original code required: α = 0 -> exactly one achievable state.
+    // Every position (shown or hidden) gets the same state; it is drawn from all
+    // states, so it may be the current one. "one" keeps an existing state.
+    if (V.a <= 0) {
+      one = one || pick(IDS);
+      ALLKEYS.forEach(function (k) { nb[k] = one; });
+      return;
+    }
     var others = IDS.filter(function (i) { return i !== center; });
     var structured = [];
     shuffle(fresh.slice()).forEach(function (k) {
@@ -688,9 +697,16 @@
     else {
       added = shuffle(ALLKEYS.filter(function (k) { return act.indexOf(k) < 0; })).slice(0, K - act.length);
       act = act.concat(added);
-      fillFresh(nbr, act, added, cur, []);
+      fillFresh(nbr, act, added, cur, [], nbr[act[0]]); // Change to original code required (α = 0: new tiles show the existing single state)
     }
     renderGrid(added);
+  }
+
+  // Change to original code required: α turned to 0 -> collapse to one state at once
+  function applyAlpha() {
+    if (!act || !nbr || moving || V.a > 0) return;
+    fillFresh(nbr, act, [], cur, [], nbr[act[0]]);
+    renderGrid();
   }
 
   var gridEl, contentEl, locEl, pages = [], cells = [], moving = false;

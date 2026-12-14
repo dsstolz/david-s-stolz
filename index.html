@@ -194,7 +194,7 @@
         <div class="sec-body">
           <p>A click on tile <i>a</i> is an action. With <i>K</i> tiles around you (see the
             <i>K</i> dial) it has <i>K</i> + 1 possible outcomes: one of the visible tiles, or staying
-            where you are. <!-- Their probabilities form one column of a transition matrix <i>B</i>:</p>
+            where you are. </p> <!-- <p> Their probabilities form one column of a transition matrix <i>B</i>:</p>
           <p class="formula">P(s′ | a) ∝ exp(β · 𝟙[s′ = a])</p> -->
         </div>
           <!--
@@ -224,8 +224,7 @@
         <div class="sec-label"><h2>How it works</h2></div>
         <div class="sec-body">
           <p><i>ζ</i> is the precision of the likelihood mapping <i>A</i> from states to observations, so with lower <i>ζ</i>, things get more blurry.</p>
-            <!-- Precision is inverse variance, so the page is blurred with a standard deviation of</p>
-          <p class="formula">σ = σ<sub>max</sub> / √(1 + ζ) </p> --> 
+            <!-- <p>Precision is inverse variance, so the page is blurred with a standard deviation of</p> <p class="formula">σ = σ<sub>max</sub> / √(1 + ζ) </p> --> 
         </div>
           <!--
           <p><i>ζ</i> = 0 gives the maximal blur; <i>ζ</i> → ∞ a sharp page. The maximal blur and how much
@@ -285,9 +284,8 @@
           <p>After each move, the <i>K</i> visible positions are drawn anew. Tiles that were already
             visible are kept where possible; the tile you came from is just one candidate among the rest,
             so even with <i>K</i> = 1 you are not stuck going back and forth. With fewer than eight tiles
-            not every page can be one click away. <!--The <i>α</i> dial decides how well the visible tiles
-            are used to cover different pages, and <i>β</i> how reliably clicking one of them takes you
-            there.--></p>
+            not every page can be one click away.</p>
+            <!--<p>The <i>α</i> dial decides how well the visible tiles are used to cover different pages, and <i>β</i> how reliably clicking one of them takes you there.</p>-->
         </div>
       </section>
     </article>

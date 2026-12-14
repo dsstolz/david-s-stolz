@@ -34,7 +34,7 @@
     { id: 'links',         num: '03', label: 'Links',                 short: 'Links',    kind: 'page' },
     { id: 'transition',    num: 'β',  label: 'Transition precision',  short: 'Efficacy', kind: 'dial', key: 'b', read: 'beta' },
     { id: 'perception',    num: 'ζ',  label: 'Perceptual precision',  short: 'Sight',    kind: 'dial', key: 'z', read: 'zeta' },
-    { id: 'achievability', num: 'α',  label: 'State achievability',   short: 'Reach',    kind: 'dial', key: 'a', read: 'alpha' },
+    { id: 'achievability', num: 'α',  label: 'State achievability',   short: 'States',   kind: 'dial', key: 'a', read: 'alpha' },
     { id: 'actions',       num: 'K',  label: 'Number of actions',     short: 'Actions',  kind: 'dial', key: 'k', read: 'kact' }  // Change to original code required (fourth dial)
   ];
   var IDS = STATES.map(function (s) { return s.id; });
